@@ -3,9 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Om Sai Trade Concern News & Events - Stay updated with our latest news and announcements.">
-    <title>News & Events - Om Sai Trade Concern</title>
-    
+    <meta name="description" content="Om Sai Trade Concern News & Events - Stay updated with our latest product announcements and certifications.">
+    <title>News &amp; Events - Om Sai Trade Concern</title>
+    <link rel="icon" href="images/LOGO.gif" type="image/gif">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
     <!-- Modern CSS System -->
     <link href="css/base.css" rel="stylesheet">
     <link href="css/layout.css" rel="stylesheet">
@@ -21,9 +25,18 @@
         <header class="modern-header">
             <div class="header-wrapper">
                 <div class="header-logo">
-                    <a href="index.html"><img src="images/LOGO.gif" alt="Om Sai Trade Concern Logo"></a>
+                    <a href="index.html">
+                        <span class="logo-badge"><img src="images/LOGO.gif" alt="Om Sai Trade Concern Logo"></span>
+                        <span class="brand-text">
+                            <span class="brand-name">Om Sai Trade Concern</span>
+                            <span class="brand-tagline">ISO 9001:2000 Certified</span>
+                        </span>
+                    </a>
                 </div>
-                <nav class="modern-nav" aria-label="Main Navigation">
+                <button type="button" class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav id="main-nav" class="modern-nav" aria-label="Main Navigation">
                     <a href="index.html">Home</a>
                     <a href="products.html">Products</a>
                     <a href="clients.html">Clients</a>
@@ -36,10 +49,11 @@
         </header>
 
         <!-- Hero Section -->
-        <section class="hero hero-small news-hero" style="background: linear-gradient(135deg, rgba(1, 107, 185, 0.9) 0%, rgba(58, 148, 225, 0.85) 100%), url('images/inner-banner.jpg') center/cover no-repeat;">
+        <section class="hero hero-small news-hero">
             <div class="hero-content">
-                <h1 class="hero-title">News & Events</h1>
-                <p class="hero-subtitle">Stay updated with our latest news and announcements</p>
+                <span class="hero-badge">Company Updates</span>
+                <h1 class="hero-title">News &amp; Events</h1>
+                <p class="hero-subtitle">Stay updated with our latest announcements and milestones</p>
             </div>
         </section>
 
@@ -47,26 +61,24 @@
         <main class="main-content">
             <!-- Sidebar -->
             <aside class="sidebar">
-                <!-- Customer Voice -->
                 <div class="sidebar-box">
                     <h3>Customers Voice</h3>
-                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.6;">
-                        Om Sai Trade is a high-flying ISO 9001:2000 certified company. The certification itself talks about the quality benchmark being maintained by the firm.
+                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.65;">
+                        &ldquo;Om Sai Trade is a high-flying ISO 9001:2000 certified company. The certification itself talks about the quality benchmark being maintained by the firm.&rdquo;
                     </p>
                     <a href="customer-voice.html" class="read-more">Read More</a>
                 </div>
 
-                <!-- Certifications -->
                 <div class="sidebar-box">
                     <h3>Our Certifications</h3>
                     <div class="certification">
-                        <a href="images/ISO omsai-2.JPG" target="_blank">
+                        <a href="images/ISO omsai-2.JPG" title="Click to view full ISO 9001:2000 Certificate">
                             <img src="images/certification.gif" alt="ISO 9001:2000 Certification" loading="lazy">
                         </a>
+                        <p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; margin-bottom: 0;">Click badge to view certificate</p>
                     </div>
                 </div>
 
-                <!-- Quick Links -->
                 <div class="sidebar-box">
                     <h3>Quick Links</h3>
                     <ul class="list-arrow">
@@ -80,53 +92,60 @@
 
             <!-- Content Area -->
             <section class="content-area">
-                <h2 style="color: var(--primary-color); margin-bottom: var(--spacing-xl);">Latest News & Events</h2>
+                <h2 style="color: var(--primary-deep); margin-bottom: var(--spacing-xl);">Latest News &amp; Announcements</h2>
 
                 <div class="news-grid">
                     <!-- News Item 1 -->
-                    <article class="news-card card">
+                    <article class="news-card">
+                        <div class="card-media">
+                            <img src="images/products/power-backup.jpg" alt="Enterprise UPS and backup power equipment" loading="lazy">
+                        </div>
                         <div class="news-card-body">
                             <span class="news-card-date">27 October 2011</span>
-                            <h3 class="news-card-title">We are coming with new products</h3>
+                            <h3 class="news-card-title">Expanding Catalog With New Telecom &amp; Power Solutions</h3>
                             <p class="news-card-text">
-                                Om Sai Trade Concern is expanding its product line to better serve our customers. Stay tuned for exciting new additions to our catalog.
+                                Om Sai Trade Concern continues to expand its product line across UPS systems, VRLA batteries, and telecom infrastructure to better serve enterprise and government clients.
                             </p>
-                            <a href="#" class="card-link">Read More</a>
+                            <a href="products.html" class="card-link">Explore Products</a>
                         </div>
                     </article>
 
                     <!-- News Item 2 -->
-                    <article class="news-card card">
+                    <article class="news-card">
+                        <div class="card-media">
+                            <img src="images/products/telecom-equipment.jpg" alt="Telecommunication fiber optic equipment rack" loading="lazy">
+                        </div>
                         <div class="news-card-body">
                             <span class="news-card-date">27 September 2011</span>
-                            <h3 class="news-card-title">We are coming with new products</h3>
+                            <h3 class="news-card-title">New Certified Equipment Lines Added</h3>
                             <p class="news-card-text">
-                                Exciting updates coming to our product offerings. We continue to source the best quality equipment for our valued customers.
+                                Exciting additions to our telecom access, OFC cabling, and transmission hardware offerings—sourced directly from certified international manufacturers.
                             </p>
-                            <a href="#" class="card-link">Read More</a>
+                            <a href="services.html" class="card-link">View Services</a>
                         </div>
                     </article>
 
                     <!-- News Item 3 -->
-                    <article class="news-card card">
+                    <article class="news-card">
+                        <div class="card-media">
+                            <img src="images/about/company-overview.jpg" alt="Om Sai Trade Concern ISO certified operations" loading="lazy">
+                        </div>
                         <div class="news-card-body">
-                            <span class="news-card-date">ISO Certification</span>
-                            <h3 class="news-card-title">ISO 9001:2000 Certified</h3>
+                            <span class="news-card-date">Quality Milestone</span>
+                            <h3 class="news-card-title">ISO 9001:2000 Quality Management</h3>
                             <p class="news-card-text">
-                                Om Sai Trade Concern maintains its ISO 9001:2000 certification, reflecting our commitment to quality and excellence in all our operations.
+                                Om Sai Trade Concern upholds its ISO 9001:2000 certification, reflecting our ongoing commitment to quality, compliance, and customer satisfaction.
                             </p>
-                            <a href="#" class="card-link">Read More</a>
+                            <a href="about-us.html" class="card-link">About Our Standards</a>
                         </div>
                     </article>
                 </div>
 
-                <!-- Newsletter Signup -->
-                <div style="text-align: center; margin-top: var(--spacing-xxl); padding: var(--spacing-xl); background: var(--bg-gray); border-radius: var(--radius-lg);">
-                    <h3 style="margin-bottom: var(--spacing-md);">Stay Updated</h3>
-                    <p style="color: var(--text-secondary); margin-bottom: var(--spacing-lg);">
-                        Contact us to receive updates about new products and services.
-                    </p>
-                    <a href="contact-us.html" class="btn btn-primary">Contact Us</a>
+                <!-- CTA -->
+                <div class="cta-banner">
+                    <h3>Stay Updated on Product Availability</h3>
+                    <p>Contact our team to receive product specifications, availability updates, and tender support.</p>
+                    <a href="contact-us.html" class="btn btn-outline btn-lg">Contact Us</a>
                 </div>
             </section>
         </main>
@@ -135,44 +154,45 @@
         <footer class="site-footer">
             <div class="footer-content">
                 <div class="footer-section">
+                    <h4>Om Sai Trade Concern</h4>
+                    <p>ISO 9001:2000 certified international trader and supplier of electrical, electronic, power backup, and telecom equipment across Nepal.</p>
+                </div>
+                <div class="footer-section">
                     <h4>Company</h4>
                     <ul>
                         <li><a href="about-us.html">About Us</a></li>
-                        <li><a href="about-us.html">Vision & Mission</a></li>
+                        <li><a href="clients.html">Our Clients</a></li>
+                        <li><a href="customer-voice.html">Customer Voice</a></li>
+                        <li><a href="news-events.html">News &amp; Events</a></li>
                         <li><a href="careers.html">Careers</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Services</h4>
+                    <h4>Products &amp; Services</h4>
                     <ul>
-                        <li><a href="services.html">Supply of Electrical Equipment</a></li>
+                        <li><a href="products.html">Product Catalog</a></li>
+                        <li><a href="services.html">Our Services</a></li>
                         <li><a href="services.html">Tender Based Supply</a></li>
-                        <li><a href="services.html">Telecom Equipment</a></li>
+                        <li><a href="products.html">Power &amp; Backup Systems</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Products</h4>
-                    <ul>
-                        <li><a href="products.html">Telecommunication Equipment</a></li>
-                        <li><a href="products.html">Transmission Equipment</a></li>
-                        <li><a href="products.html">Telecom Testing Equipment</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Help & Support</h4>
+                    <h4>Contact &amp; Support</h4>
                     <ul>
                         <li><a href="contact-us.html">Contact Us</a></li>
-                        <li><a href="enquiry.html">Enquiry</a></li>
+                        <li><a href="enquiry.html">Request a Quote</a></li>
+                        <li><a href="mailto:info@omsai-trade.com">info@omsai-trade.com</a></li>
+                        <li><a href="tel:+97771587633">+977-71-587633</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>Copyright © 2026 Om Sai Trade Concern. All rights reserved.</p>
+                <p>Copyright &copy; 2026 Om Sai Trade Concern. All rights reserved.</p>
             </div>
         </footer>
     </div>
 
-    <!-- Chatbot -->
-    <script src="js/chatbot.js"></script>
+    <script src="js/site.js" defer></script>
+    <script src="js/chatbot.js" defer></script>
 </body>
 </html>

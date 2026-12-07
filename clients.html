@@ -3,9 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Om Sai Trade Concern Clients - Our valued customers and partners across various industries.">
+    <meta name="description" content="Om Sai Trade Concern Clients - Our valued customers and partners across government, telecom, power, and enterprise sectors.">
     <title>Our Clients - Om Sai Trade Concern</title>
-    
+    <link rel="icon" href="images/LOGO.gif" type="image/gif">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
     <!-- Modern CSS System -->
     <link href="css/base.css" rel="stylesheet">
     <link href="css/layout.css" rel="stylesheet">
@@ -21,9 +25,18 @@
         <header class="modern-header">
             <div class="header-wrapper">
                 <div class="header-logo">
-                    <a href="index.html"><img src="images/LOGO.gif" alt="Om Sai Trade Concern Logo"></a>
+                    <a href="index.html">
+                        <span class="logo-badge"><img src="images/LOGO.gif" alt="Om Sai Trade Concern Logo"></span>
+                        <span class="brand-text">
+                            <span class="brand-name">Om Sai Trade Concern</span>
+                            <span class="brand-tagline">ISO 9001:2000 Certified</span>
+                        </span>
+                    </a>
                 </div>
-                <nav class="modern-nav" aria-label="Main Navigation">
+                <button type="button" class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav id="main-nav" class="modern-nav" aria-label="Main Navigation">
                     <a href="index.html">Home</a>
                     <a href="products.html">Products</a>
                     <a href="clients.html">Clients</a>
@@ -36,10 +49,11 @@
         </header>
 
         <!-- Hero Section -->
-        <section class="hero hero-small clients-hero" style="background: linear-gradient(135deg, rgba(1, 107, 185, 0.9) 0%, rgba(58, 148, 225, 0.85) 100%), url('images/inner-banner.jpg') center/cover no-repeat;">
+        <section class="hero hero-small clients-hero">
             <div class="hero-content">
+                <span class="hero-badge">Trusted Partnerships</span>
                 <h1 class="hero-title">Our Clients</h1>
-                <p class="hero-subtitle">Trusted by leading organizations across various industries</p>
+                <p class="hero-subtitle">Trusted by leading government, telecom, and enterprise organizations</p>
             </div>
         </section>
 
@@ -47,123 +61,143 @@
         <main class="main-content">
             <!-- Sidebar -->
             <aside class="sidebar">
-                <!-- News & Events -->
                 <div class="sidebar-box">
-                    <h3>News & Events</h3>
-                    <div class="news-item">
-                        <span class="news-date">27 Sep 11</span>
-                        <a href="news-events.html" class="news-link">We are coming with new products</a>
-                    </div>
+                    <h3>News &amp; Events</h3>
                     <div class="news-item">
                         <span class="news-date">27 Oct 11</span>
-                        <a href="news-events.html" class="news-link">We are coming with new products</a>
+                        <a href="news-events.html" class="news-link">Expanding catalog with new telecom &amp; power solutions</a>
+                    </div>
+                    <div class="news-item">
+                        <span class="news-date">27 Sep 11</span>
+                        <a href="news-events.html" class="news-link">New certified equipment lines added for enterprise supply</a>
                     </div>
                     <a href="news-events.html" class="read-more">Read More</a>
                 </div>
 
-                <!-- Customer Voice -->
                 <div class="sidebar-box">
                     <h3>Customers Voice</h3>
-                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.6;">
-                        Om Sai Trade is a high-flying ISO 9001:2000 certified company. The certification itself talks about the quality benchmark being maintained by the firm.
+                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.65;">
+                        &ldquo;Om Sai Trade is a high-flying ISO 9001:2000 certified company. The certification itself talks about the quality benchmark being maintained by the firm.&rdquo;
                     </p>
                     <a href="customer-voice.html" class="read-more">Read More</a>
                 </div>
 
-                <!-- Certifications -->
                 <div class="sidebar-box">
                     <h3>Our Certifications</h3>
                     <div class="certification">
-                        <a href="images/ISO omsai-2.JPG" target="_blank">
+                        <a href="images/ISO omsai-2.JPG" title="Click to view full ISO 9001:2000 Certificate">
                             <img src="images/certification.gif" alt="ISO 9001:2000 Certification" loading="lazy">
                         </a>
+                        <p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; margin-bottom: 0;">Click badge to view certificate</p>
                     </div>
                 </div>
             </aside>
 
             <!-- Content Area -->
             <section class="content-area">
-                <h2 style="color: var(--primary-color); margin-bottom: var(--spacing-md);">Our Valued Clients</h2>
+                <h2 style="color: var(--primary-deep); margin-bottom: var(--spacing-sm);">Our Valued Clients</h2>
                 <p style="color: var(--text-secondary); margin-bottom: var(--spacing-xl);">
-                    We are proud to serve a diverse range of clients including government organizations, telecom companies, and private enterprises. Our commitment to quality and timely delivery has earned us their trust.
+                    We are proud to serve a diverse portfolio of public-sector departments, telecommunications carriers, energy utilities, and private enterprises. Our focus on certified quality and dependable fulfillment has built enduring partnerships across Nepal.
                 </p>
 
                 <!-- Client Sectors -->
                 <h3 style="margin-bottom: var(--spacing-lg);">Industries We Serve</h3>
                 <div class="grid grid-3" style="margin-bottom: var(--spacing-xxl);">
-                    <div class="card service-card" style="text-align: center; padding: var(--spacing-xl);">
-                        <div style="font-size: 48px; margin-bottom: var(--spacing-md);">🏛️</div>
-                        <h4>Government Organizations</h4>
-                        <p style="color: var(--text-secondary); font-size: 14px;">Trusted vendor for various government tender projects</p>
-                    </div>
-                    <div class="card service-card" style="text-align: center; padding: var(--spacing-xl);">
-                        <div style="font-size: 48px; margin-bottom: var(--spacing-md);">📡</div>
-                        <h4>Telecom Companies</h4>
-                        <p style="color: var(--text-secondary); font-size: 14px;">Supplying equipment to major telecom operators</p>
-                    </div>
-                    <div class="card service-card" style="text-align: center; padding: var(--spacing-xl);">
-                        <div style="font-size: 48px; margin-bottom: var(--spacing-md);">🏢</div>
-                        <h4>Private Enterprises</h4>
-                        <p style="color: var(--text-secondary); font-size: 14px;">Serving diverse industries with quality products</p>
-                    </div>
-                    <div class="card service-card" style="text-align: center; padding: var(--spacing-xl);">
-                        <div style="font-size: 48px; margin-bottom: var(--spacing-md);">⚡</div>
-                        <h4>Power Sector</h4>
-                        <p style="color: var(--text-secondary); font-size: 14px;">Electrical equipment for power infrastructure</p>
-                    </div>
-                    <div class="card service-card" style="text-align: center; padding: var(--spacing-xl);">
-                        <div style="font-size: 48px; margin-bottom: var(--spacing-md);">🏗️</div>
-                        <h4>Infrastructure</h4>
-                        <p style="color: var(--text-secondary); font-size: 14px;">Supporting infrastructure development projects</p>
-                    </div>
-                    <div class="card service-card" style="text-align: center; padding: var(--spacing-xl);">
-                        <div style="font-size: 48px; margin-bottom: var(--spacing-md);">🔬</div>
-                        <h4>Testing Labs</h4>
-                        <p style="color: var(--text-secondary); font-size: 14px;">Providing testing equipment and solutions</p>
-                    </div>
+                    <article class="card sector-card">
+                        <div class="card-media">
+                            <img src="images/services/tender-supply.jpg" alt="Government tender engineering procurement and logistics" loading="lazy">
+                        </div>
+                        <div class="sector-card-body">
+                            <h4>Government Organizations</h4>
+                            <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 0;">Trusted vendor for public-sector tender projects and national agencies.</p>
+                        </div>
+                    </article>
+                    <article class="card sector-card">
+                        <div class="card-media">
+                            <img src="images/products/telecom-equipment.jpg" alt="Telecom fiber and RF access equipment" loading="lazy">
+                        </div>
+                        <div class="sector-card-body">
+                            <h4>Telecom Companies</h4>
+                            <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 0;">Supplying fiber access, RF, and core transmission hardware to carriers.</p>
+                        </div>
+                    </article>
+                    <article class="card sector-card">
+                        <div class="card-media">
+                            <img src="images/products/network-broadcast.jpg" alt="Enterprise server rack and broadcast networking equipment" loading="lazy">
+                        </div>
+                        <div class="sector-card-body">
+                            <h4>Private Enterprises</h4>
+                            <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 0;">Delivering reliable networking, power, and electronic hardware across industries.</p>
+                        </div>
+                    </article>
+                    <article class="card sector-card">
+                        <div class="card-media">
+                            <img src="images/products/electrical.jpg" alt="Power distribution switchgear and circuit protection" loading="lazy">
+                        </div>
+                        <div class="sector-card-body">
+                            <h4>Power Sector</h4>
+                            <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 0;">Electrical switchgear, backup power, and distribution infrastructure.</p>
+                        </div>
+                    </article>
+                    <article class="card sector-card">
+                        <div class="card-media">
+                            <img src="images/products/cables-infrastructure.jpg" alt="Optical fiber spools and HDPE conduit pipes for infrastructure" loading="lazy">
+                        </div>
+                        <div class="sector-card-body">
+                            <h4>Infrastructure</h4>
+                            <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 0;">Supporting large-scale cabling, poles, ducts, and civil telecom rollouts.</p>
+                        </div>
+                    </article>
+                    <article class="card sector-card">
+                        <div class="card-media">
+                            <img src="images/products/testing-equipment.jpg" alt="Telecom RF and fiber diagnostic testing tools" loading="lazy">
+                        </div>
+                        <div class="sector-card-body">
+                            <h4>Testing Labs</h4>
+                            <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 0;">Providing calibrated RF optimization and optical testing solutions.</p>
+                        </div>
+                    </article>
                 </div>
 
                 <!-- Why Clients Choose Us -->
-                <div style="background: var(--bg-gray); padding: var(--spacing-xl); border-radius: var(--radius-lg); margin-bottom: var(--spacing-xxl);">
+                <div style="background: var(--bg-light); border: 1px solid var(--border-light); padding: var(--spacing-xl); border-radius: var(--radius-lg);">
                     <h3 style="margin-bottom: var(--spacing-lg); text-align: center;">Why Clients Choose Us</h3>
                     <div class="grid grid-2">
                         <div class="icon-box">
                             <div class="icon-box-icon">✓</div>
                             <div class="icon-box-content">
                                 <h4>Quality Assurance</h4>
-                                <p>ISO certified products meeting international standards</p>
+                                <p>ISO certified products meeting international standards.</p>
                             </div>
                         </div>
                         <div class="icon-box">
                             <div class="icon-box-icon">⏰</div>
                             <div class="icon-box-content">
                                 <h4>Timely Delivery</h4>
-                                <p>Consistent on-time delivery track record</p>
+                                <p>Consistent on-time fulfillment track record across tenders.</p>
                             </div>
                         </div>
                         <div class="icon-box">
                             <div class="icon-box-icon">💰</div>
                             <div class="icon-box-content">
                                 <h4>Competitive Pricing</h4>
-                                <p>Best value for quality products</p>
+                                <p>Strong value through direct international sourcing.</p>
                             </div>
                         </div>
                         <div class="icon-box">
                             <div class="icon-box-icon">🤝</div>
                             <div class="icon-box-content">
                                 <h4>After-Sales Support</h4>
-                                <p>Dedicated support for all our clients</p>
+                                <p>Dedicated local support from our Bhairahawa &amp; Kathmandu offices.</p>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Call to Action -->
-                <div style="text-align: center; padding: var(--spacing-xl); background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%); border-radius: var(--radius-lg); color: white;">
-                    <h3 style="margin-bottom: var(--spacing-md); color: white;">Become Our Client</h3>
-                    <p style="margin-bottom: var(--spacing-lg); opacity: 0.9;">
-                        Join our growing list of satisfied customers. Contact us today.
-                    </p>
+                <div class="cta-banner">
+                    <h3>Partner With Om Sai Trade Concern</h3>
+                    <p>Join our growing network of satisfied public and private sector clients across Nepal.</p>
                     <a href="enquiry.html" class="btn btn-outline btn-lg">Submit Enquiry</a>
                 </div>
             </section>
@@ -173,45 +207,45 @@
         <footer class="site-footer">
             <div class="footer-content">
                 <div class="footer-section">
+                    <h4>Om Sai Trade Concern</h4>
+                    <p>ISO 9001:2000 certified international trader and supplier of electrical, electronic, power backup, and telecom equipment across Nepal.</p>
+                </div>
+                <div class="footer-section">
                     <h4>Company</h4>
                     <ul>
                         <li><a href="about-us.html">About Us</a></li>
-                        <li><a href="about-us.html">Vision & Mission</a></li>
+                        <li><a href="clients.html">Our Clients</a></li>
+                        <li><a href="customer-voice.html">Customer Voice</a></li>
+                        <li><a href="news-events.html">News &amp; Events</a></li>
                         <li><a href="careers.html">Careers</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Services</h4>
+                    <h4>Products &amp; Services</h4>
                     <ul>
-                        <li><a href="services.html">Supply of Electrical Equipment</a></li>
+                        <li><a href="products.html">Product Catalog</a></li>
+                        <li><a href="services.html">Our Services</a></li>
                         <li><a href="services.html">Tender Based Supply</a></li>
-                        <li><a href="services.html">Telecom Equipment</a></li>
-                        <li><a href="services.html">Transmission Equipment</a></li>
+                        <li><a href="products.html">Power &amp; Backup Systems</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Products</h4>
-                    <ul>
-                        <li><a href="products.html">Telecommunication Equipment</a></li>
-                        <li><a href="products.html">Transmission Equipment</a></li>
-                        <li><a href="products.html">Telecom Testing Equipment</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Help & Support</h4>
+                    <h4>Contact &amp; Support</h4>
                     <ul>
                         <li><a href="contact-us.html">Contact Us</a></li>
-                        <li><a href="enquiry.html">Enquiry</a></li>
+                        <li><a href="enquiry.html">Request a Quote</a></li>
+                        <li><a href="mailto:info@omsai-trade.com">info@omsai-trade.com</a></li>
+                        <li><a href="tel:+97771587633">+977-71-587633</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>Copyright © 2026 Om Sai Trade Concern. All rights reserved.</p>
+                <p>Copyright &copy; 2026 Om Sai Trade Concern. All rights reserved.</p>
             </div>
         </footer>
     </div>
 
-    <!-- Chatbot -->
-    <script src="js/chatbot.js"></script>
+    <script src="js/site.js" defer></script>
+    <script src="js/chatbot.js" defer></script>
 </body>
 </html>

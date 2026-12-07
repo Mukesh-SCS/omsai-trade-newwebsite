@@ -1,55 +1,55 @@
 /* ==========================================================================
-   Components CSS - Cards, Buttons, Forms, Badges
+   Components CSS - Cards, Buttons, Forms, Badges, Lightbox
    ========================================================================== */
 
-/* ==========================================================================
-   Cards
-   ========================================================================== */
-
+/* Cards */
 .card {
     background: var(--bg-white);
     border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--border-light);
     overflow: hidden;
-    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal), border-color var(--transition-normal);
+    display: flex;
+    flex-direction: column;
 }
 
 .card:hover {
     transform: translateY(-4px);
     box-shadow: var(--shadow-lg);
+    border-color: rgba(1, 107, 185, 0.25);
 }
 
-.card-image {
+.card-media {
+    position: relative;
     width: 100%;
-    height: 200px;
-    object-fit: cover;
+    height: 190px;
+    overflow: hidden;
     background: var(--bg-gray);
 }
 
-.card-image-placeholder {
+.card-media img,
+.card-image {
     width: 100%;
-    height: 200px;
-    background: linear-gradient(135deg, var(--bg-gray) 0%, #d0e1f0 100%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--primary-color);
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
 }
 
-.card-image-placeholder svg,
-.card-image-placeholder .icon {
-    width: 64px;
-    height: 64px;
-    opacity: 0.5;
+.card:hover .card-media img {
+    transform: scale(1.06);
 }
 
 .card-body {
     padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
 .card-title {
-    font-size: var(--font-size-xl);
-    font-weight: 600;
+    font-size: var(--font-size-lg);
+    font-weight: 700;
     margin-bottom: var(--spacing-sm);
     color: var(--text-primary);
 }
@@ -65,14 +65,15 @@
     display: inline-flex;
     align-items: center;
     color: var(--primary-color);
-    font-weight: 500;
+    font-weight: 600;
     font-size: var(--font-size-sm);
-    gap: var(--spacing-xs);
+    gap: 6px;
+    margin-top: auto;
 }
 
 .card-link:hover {
     text-decoration: none;
-    gap: var(--spacing-sm);
+    color: var(--primary-dark);
 }
 
 .card-link::after {
@@ -84,60 +85,18 @@
     transform: translateX(4px);
 }
 
-/* Service Card */
-.service-card {
-    text-align: center;
-    padding: var(--spacing-xl);
-}
-
-.service-card .card-icon {
-    width: 80px;
-    height: 80px;
-    margin: 0 auto var(--spacing-lg);
-    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--bg-white);
-    font-size: 32px;
-}
-
-.service-card .card-title {
-    font-size: var(--font-size-lg);
-}
-
-/* Product Card */
-.product-card .card-image {
-    height: 180px;
-}
-
-.product-card .card-category {
-    display: inline-block;
-    background: var(--primary-color);
-    color: var(--bg-white);
-    padding: var(--spacing-xs) var(--spacing-sm);
-    border-radius: var(--radius-sm);
-    font-size: var(--font-size-xs);
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    margin-bottom: var(--spacing-sm);
-}
-
-/* ==========================================================================
-   Buttons
-   ========================================================================== */
-
+/* Buttons */
 .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: var(--spacing-sm);
-    padding: var(--spacing-md) var(--spacing-xl);
-    font-size: var(--font-size-base);
-    font-weight: 500;
+    padding: 12px 24px;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    font-family: var(--font-primary);
     text-decoration: none;
-    border: none;
+    border: 2px solid transparent;
     border-radius: var(--radius-md);
     cursor: pointer;
     transition: all var(--transition-fast);
@@ -146,27 +105,36 @@
 
 .btn:hover {
     text-decoration: none;
+    transform: translateY(-1px);
 }
 
-.btn:focus {
+.btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn:focus-visible {
     outline: none;
-    box-shadow: 0 0 0 3px rgba(1, 107, 185, 0.3);
+    box-shadow: 0 0 0 3px rgba(1, 107, 185, 0.35);
 }
 
 .btn-primary {
-    background: var(--primary-color);
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
     color: var(--bg-white);
+    box-shadow: 0 4px 14px rgba(1, 107, 185, 0.28);
 }
 
 .btn-primary:hover {
-    background: var(--primary-dark);
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-color) 100%);
     color: var(--bg-white);
+    box-shadow: 0 6px 20px rgba(1, 107, 185, 0.36);
 }
 
 .btn-secondary {
     background: var(--bg-white);
     color: var(--primary-color);
-    border: 2px solid var(--primary-color);
+    border-color: var(--primary-color);
 }
 
 .btn-secondary:hover {
@@ -175,38 +143,38 @@
 }
 
 .btn-outline {
-    background: transparent;
+    background: rgba(255, 255, 255, 0.1);
     color: var(--bg-white);
-    border: 2px solid var(--bg-white);
+    border-color: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(6px);
 }
 
 .btn-outline:hover {
     background: var(--bg-white);
-    color: var(--primary-color);
+    color: var(--primary-deep);
+    border-color: var(--bg-white);
 }
 
 .btn-sm {
-    padding: var(--spacing-sm) var(--spacing-md);
-    font-size: var(--font-size-sm);
+    padding: 8px 16px;
+    font-size: 13px;
 }
 
 .btn-lg {
-    padding: var(--spacing-lg) var(--spacing-xxl);
-    font-size: var(--font-size-lg);
+    padding: 14px 30px;
+    font-size: var(--font-size-base);
 }
 
-/* ==========================================================================
-   Forms
-   ========================================================================== */
-
+/* Forms */
 .form-group {
-    margin-bottom: var(--spacing-lg);
+    margin-bottom: var(--spacing-md);
 }
 
 .form-label {
     display: block;
-    font-weight: 500;
-    margin-bottom: var(--spacing-sm);
+    font-weight: 600;
+    font-size: var(--font-size-sm);
+    margin-bottom: 6px;
     color: var(--text-primary);
 }
 
@@ -216,10 +184,11 @@
 
 .form-control {
     width: 100%;
-    padding: var(--spacing-md);
-    font-size: var(--font-size-base);
+    padding: 12px 14px;
+    font-size: 15px;
     font-family: var(--font-primary);
-    border: 2px solid var(--border-light);
+    color: var(--text-primary);
+    border: 1.5px solid var(--border-medium);
     border-radius: var(--radius-md);
     background: var(--bg-white);
     transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
@@ -228,7 +197,7 @@
 .form-control:focus {
     outline: none;
     border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(1, 107, 185, 0.1);
+    box-shadow: 0 0 0 3px rgba(1, 107, 185, 0.14);
 }
 
 .form-control::placeholder {
@@ -240,43 +209,43 @@
 }
 
 textarea.form-control {
-    min-height: 150px;
+    min-height: 135px;
     resize: vertical;
 }
 
 select.form-control {
     appearance: none;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23666' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10l-5 5z'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23475569' viewBox='0 0 16 16'%3E%3Cpath d='M8 11L3 6h10l-5 5z'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
-    background-position: right 12px center;
+    background-position: right 14px center;
     padding-right: 40px;
 }
 
-/* Form Messages */
 .form-message {
-    padding: var(--spacing-md);
+    padding: 14px 16px;
     border-radius: var(--radius-md);
     margin-bottom: var(--spacing-lg);
     font-size: var(--font-size-sm);
+    font-weight: 500;
+    line-height: 1.5;
 }
 
 .form-message-success {
-    background: #d4edda;
-    color: #155724;
-    border: 1px solid #c3e6cb;
+    background: #ECFDF5;
+    color: #065F46;
+    border: 1px solid #A7F3D0;
 }
 
 .form-message-error {
-    background: #f8d7da;
-    color: #721c24;
-    border: 1px solid #f5c6cb;
+    background: #FEF2F2;
+    color: #991B1B;
+    border: 1px solid #FECACA;
 }
 
-/* Form Layout */
 .form-row {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: var(--spacing-lg);
+    gap: var(--spacing-md);
 }
 
 @media (max-width: 768px) {
@@ -285,19 +254,16 @@ select.form-control {
     }
 }
 
-/* ==========================================================================
-   Badges
-   ========================================================================== */
-
+/* Badges */
 .badge {
     display: inline-flex;
     align-items: center;
-    padding: var(--spacing-xs) var(--spacing-sm);
-    font-size: var(--font-size-xs);
-    font-weight: 500;
+    padding: 4px 10px;
+    font-size: 11.5px;
+    font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.5px;
-    border-radius: var(--radius-sm);
+    letter-spacing: 0.05em;
+    border-radius: 999px;
 }
 
 .badge-primary {
@@ -307,7 +273,7 @@ select.form-control {
 
 .badge-secondary {
     background: var(--bg-gray);
-    color: var(--text-secondary);
+    color: var(--primary-deep);
 }
 
 .badge-success {
@@ -316,39 +282,37 @@ select.form-control {
 }
 
 .badge-iso {
-    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+    background: linear-gradient(135deg, #10B981 0%, #059669 100%);
     color: var(--bg-white);
-    padding: var(--spacing-sm) var(--spacing-md);
-    font-size: var(--font-size-sm);
+    padding: 8px 16px;
+    font-size: 13px;
 }
 
-/* ==========================================================================
-   News Items
-   ========================================================================== */
-
+/* News Items */
 .news-item {
-    padding-bottom: var(--spacing-md);
-    margin-bottom: var(--spacing-md);
+    padding-bottom: 12px;
+    margin-bottom: 12px;
     border-bottom: 1px solid var(--border-light);
 }
 
-.news-item:last-child {
+.news-item:last-of-type {
     border-bottom: none;
     margin-bottom: 0;
     padding-bottom: 0;
 }
 
 .news-date {
-    font-size: var(--font-size-xs);
-    font-weight: 600;
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 700;
     color: var(--primary-color);
-    margin-bottom: var(--spacing-xs);
+    margin-bottom: 4px;
 }
 
 .news-link {
     color: var(--text-secondary);
     font-size: var(--font-size-sm);
-    line-height: var(--line-height-normal);
+    line-height: 1.45;
     display: block;
 }
 
@@ -357,23 +321,19 @@ select.form-control {
     text-decoration: none;
 }
 
-/* ==========================================================================
-   Read More Link
-   ========================================================================== */
-
+/* Read More Link */
 .read-more {
     display: inline-flex;
     align-items: center;
     color: var(--primary-color);
     font-size: var(--font-size-sm);
-    font-weight: 500;
+    font-weight: 600;
     margin-top: var(--spacing-md);
-    gap: var(--spacing-xs);
+    gap: 6px;
 }
 
 .read-more:hover {
     text-decoration: none;
-    gap: var(--spacing-sm);
 }
 
 .read-more::after {
@@ -385,51 +345,56 @@ select.form-control {
     transform: translateX(4px);
 }
 
-/* ==========================================================================
-   Certification Badge
-   ========================================================================== */
-
+/* Certification Badge */
 .certification {
     text-align: center;
 }
 
 .certification img {
-    max-width: 100%;
-    height: auto;
+    margin: 0 auto;
     border-radius: var(--radius-md);
-    transition: transform var(--transition-normal);
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+    border: 1px solid var(--border-light);
 }
 
 .certification img:hover {
-    transform: scale(1.02);
+    transform: scale(1.03);
+    box-shadow: var(--shadow-md);
 }
 
-/* ==========================================================================
-   Icon Boxes
-   ========================================================================== */
-
+/* Icon Boxes */
 .icon-box {
     display: flex;
     align-items: flex-start;
     gap: var(--spacing-md);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    background: var(--bg-light);
+    border: 1px solid var(--border-light);
+    transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.icon-box:hover {
+    border-color: rgba(1, 107, 185, 0.3);
+    box-shadow: var(--shadow-sm);
 }
 
 .icon-box-icon {
-    width: 48px;
-    height: 48px;
+    width: 44px;
+    height: 44px;
     flex-shrink: 0;
-    background: var(--primary-color);
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
     color: var(--bg-white);
-    border-radius: var(--radius-md);
+    border-radius: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 24px;
+    font-size: 20px;
 }
 
 .icon-box-content h4 {
-    font-size: var(--font-size-lg);
-    margin-bottom: var(--spacing-xs);
+    font-size: var(--font-size-base);
+    margin-bottom: 4px;
 }
 
 .icon-box-content p {
@@ -438,19 +403,20 @@ select.form-control {
     margin: 0;
 }
 
-/* ==========================================================================
-   List Styles
-   ========================================================================== */
-
-.list-check {
+/* Lists */
+.list-check,
+.list-arrow {
     list-style: none;
     padding: 0;
+    margin-bottom: 0;
 }
 
-.list-check li {
+.list-check li,
+.list-arrow li {
     position: relative;
-    padding-left: var(--spacing-xl);
-    margin-bottom: var(--spacing-sm);
+    padding-left: 22px;
+    margin-bottom: 8px;
+    color: var(--text-secondary);
 }
 
 .list-check li::before {
@@ -458,18 +424,7 @@ select.form-control {
     position: absolute;
     left: 0;
     color: var(--accent-green);
-    font-weight: bold;
-}
-
-.list-arrow {
-    list-style: none;
-    padding: 0;
-}
-
-.list-arrow li {
-    position: relative;
-    padding-left: var(--spacing-lg);
-    margin-bottom: var(--spacing-sm);
+    font-weight: 700;
 }
 
 .list-arrow li::before {
@@ -477,47 +432,100 @@ select.form-control {
     position: absolute;
     left: 0;
     color: var(--primary-color);
+    font-weight: 600;
 }
 
-/* ==========================================================================
-   Dividers
-   ========================================================================== */
-
-.divider {
-    height: 1px;
-    background: var(--border-light);
-    margin: var(--spacing-xl) 0;
+/* Callout / CTA Banner */
+.cta-banner {
+    text-align: center;
+    margin-top: var(--spacing-xxl);
+    padding: var(--spacing-xl);
+    background: linear-gradient(135deg, var(--primary-deep) 0%, var(--primary-color) 100%);
+    border-radius: var(--radius-xl);
+    color: #FFFFFF;
+    box-shadow: var(--shadow-md);
 }
 
-.divider-thick {
-    height: 4px;
-    background: var(--primary-color);
-    width: 60px;
+.cta-banner h3 {
+    color: #FFFFFF;
+    margin-bottom: var(--spacing-sm);
 }
 
-/* ==========================================================================
-   Mobile Navigation Toggle
-   ========================================================================== */
+.cta-banner p {
+    color: rgba(255, 255, 255, 0.88);
+    max-width: 580px;
+    margin: 0 auto var(--spacing-lg);
+}
 
-.nav-toggle {
+/* Filter Pill Bar */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+}
+
+.filter-input {
+    max-width: 280px;
+    padding: 9px 14px;
+    border-radius: 999px;
+    border: 1.5px solid var(--border-medium);
+    font-size: 14px;
+    font-family: var(--font-primary);
+}
+
+.filter-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+/* Lightbox Modal for Certificate / Product Images */
+.cert-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(15, 23, 42, 0.82);
+    backdrop-filter: blur(4px);
     display: none;
-    background: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.cert-modal.open {
+    display: flex;
+}
+
+.cert-modal-content {
+    position: relative;
+    background: #FFFFFF;
+    border-radius: var(--radius-lg);
+    padding: 16px;
+    max-width: 620px;
+    width: 100%;
+    box-shadow: var(--shadow-xl);
+    text-align: center;
+}
+
+.cert-modal-content img {
+    margin: 0 auto;
+    max-height: 78vh;
+    border-radius: var(--radius-md);
+}
+
+.cert-modal-close {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
     border: none;
-    padding: var(--spacing-sm);
+    background: var(--primary-deep);
+    color: #FFFFFF;
+    font-size: 18px;
     cursor: pointer;
-}
-
-.nav-toggle span {
-    display: block;
-    width: 24px;
-    height: 2px;
-    background: var(--bg-white);
-    margin: 5px 0;
-    transition: var(--transition-fast);
-}
-
-@media (max-width: 768px) {
-    .nav-toggle {
-        display: block;
-    }
+    box-shadow: var(--shadow-md);
 }

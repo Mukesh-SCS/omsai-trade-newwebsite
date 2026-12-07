@@ -4,7 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Page Not Found - Om Sai Trade Concern</title>
-    
+    <link rel="icon" href="images/LOGO.gif" type="image/gif">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
     <!-- Modern CSS System -->
     <link href="css/base.css" rel="stylesheet">
     <link href="css/layout.css" rel="stylesheet">
@@ -19,9 +23,18 @@
         <header class="modern-header">
             <div class="header-wrapper">
                 <div class="header-logo">
-                    <a href="index.html"><img src="images/LOGO.gif" alt="Om Sai Trade Concern Logo"></a>
+                    <a href="index.html">
+                        <span class="logo-badge"><img src="images/LOGO.gif" alt="Om Sai Trade Concern Logo"></span>
+                        <span class="brand-text">
+                            <span class="brand-name">Om Sai Trade Concern</span>
+                            <span class="brand-tagline">ISO 9001:2000 Certified</span>
+                        </span>
+                    </a>
                 </div>
-                <nav class="modern-nav" aria-label="Main Navigation">
+                <button type="button" class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav id="main-nav" class="modern-nav" aria-label="Main Navigation">
                     <a href="index.html">Home</a>
                     <a href="products.html">Products</a>
                     <a href="clients.html">Clients</a>
@@ -34,14 +47,14 @@
         </header>
 
         <!-- 404 Content -->
-        <main style="flex: 1; display: flex; align-items: center; justify-content: center; padding: var(--spacing-xxl);">
-            <div style="text-align: center; max-width: 600px;">
-                <div style="font-size: 120px; color: var(--primary-color); margin-bottom: var(--spacing-lg);">404</div>
+        <main style="flex: 1; display: flex; align-items: center; justify-content: center; padding: var(--spacing-xxl) var(--container-padding);">
+            <div style="text-align: center; max-width: 560px; background: var(--bg-white); padding: var(--spacing-xxl); border-radius: var(--radius-xl); border: 1px solid var(--border-light); box-shadow: var(--shadow-md);">
+                <div style="font-size: 88px; font-weight: 800; color: var(--primary-color); line-height: 1; margin-bottom: var(--spacing-md);">404</div>
                 <h1 style="font-size: var(--font-size-3xl); margin-bottom: var(--spacing-md);">Page Not Found</h1>
-                <p style="color: var(--text-secondary); font-size: var(--font-size-lg); margin-bottom: var(--spacing-xl);">
+                <p style="color: var(--text-secondary); font-size: var(--font-size-base); margin-bottom: var(--spacing-xl);">
                     Sorry, the page you are looking for doesn't exist or has been moved.
                 </p>
-                <div style="display: flex; gap: var(--spacing-md); justify-content: center; flex-wrap: wrap;">
+                <div class="flex flex-wrap flex-center gap-md">
                     <a href="index.html" class="btn btn-primary btn-lg">Go to Homepage</a>
                     <a href="contact-us.html" class="btn btn-secondary btn-lg">Contact Us</a>
                 </div>
@@ -52,36 +65,44 @@
         <footer class="site-footer">
             <div class="footer-content">
                 <div class="footer-section">
+                    <h4>Om Sai Trade Concern</h4>
+                    <p>ISO 9001:2000 certified international trader and supplier of electrical, electronic, power backup, and telecom equipment across Nepal.</p>
+                </div>
+                <div class="footer-section">
                     <h4>Company</h4>
                     <ul>
                         <li><a href="about-us.html">About Us</a></li>
+                        <li><a href="clients.html">Our Clients</a></li>
+                        <li><a href="customer-voice.html">Customer Voice</a></li>
+                        <li><a href="news-events.html">News &amp; Events</a></li>
                         <li><a href="careers.html">Careers</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Services</h4>
+                    <h4>Products &amp; Services</h4>
                     <ul>
+                        <li><a href="products.html">Product Catalog</a></li>
                         <li><a href="services.html">Our Services</a></li>
+                        <li><a href="services.html">Tender Based Supply</a></li>
+                        <li><a href="products.html">Power &amp; Backup Systems</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Products</h4>
-                    <ul>
-                        <li><a href="products.html">Our Products</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Help & Support</h4>
+                    <h4>Contact &amp; Support</h4>
                     <ul>
                         <li><a href="contact-us.html">Contact Us</a></li>
-                        <li><a href="enquiry.html">Enquiry</a></li>
+                        <li><a href="enquiry.html">Request a Quote</a></li>
+                        <li><a href="mailto:info@omsai-trade.com">info@omsai-trade.com</a></li>
+                        <li><a href="tel:+97771587633">+977-71-587633</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>Copyright © 2026 Om Sai Trade Concern. All rights reserved.</p>
+                <p>Copyright &copy; 2026 Om Sai Trade Concern. All rights reserved.</p>
             </div>
         </footer>
     </div>
+
+    <script src="js/site.js" defer></script>
 </body>
 </html>

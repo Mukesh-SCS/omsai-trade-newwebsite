@@ -313,8 +313,14 @@ class Chatbot {
         const messageDiv = document.createElement('div');
         messageDiv.className = `chat-message ${sender}-message`;
         
-        // Format the text (convert \n to <br>)
-        const formattedText = text.replace(/\n/g, '<br>');
+        // Escape HTML first, then convert newlines to <br>
+        const escapedText = String(text)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+        const formattedText = escapedText.replace(/\n/g, '<br>');
         
         if (sender === 'bot') {
             messageDiv.innerHTML = `

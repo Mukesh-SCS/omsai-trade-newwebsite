@@ -3,9 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact Om Sai Trade Concern - Get in touch with our team for electrical and telecom equipment inquiries.">
+    <meta name="description" content="Contact Om Sai Trade Concern - Get in touch with our Bhairahawa Head Office or Kathmandu Office for electrical and telecom inquiries.">
     <title>Contact Us - Om Sai Trade Concern</title>
-    
+    <link rel="icon" href="images/LOGO.gif" type="image/gif">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
     <!-- Modern CSS System -->
     <link href="css/base.css" rel="stylesheet">
     <link href="css/layout.css" rel="stylesheet">
@@ -21,9 +25,18 @@
         <header class="modern-header">
             <div class="header-wrapper">
                 <div class="header-logo">
-                    <a href="index.html"><img src="images/LOGO.gif" alt="Om Sai Trade Concern Logo"></a>
+                    <a href="index.html">
+                        <span class="logo-badge"><img src="images/LOGO.gif" alt="Om Sai Trade Concern Logo"></span>
+                        <span class="brand-text">
+                            <span class="brand-name">Om Sai Trade Concern</span>
+                            <span class="brand-tagline">ISO 9001:2000 Certified</span>
+                        </span>
+                    </a>
                 </div>
-                <nav class="modern-nav" aria-label="Main Navigation">
+                <button type="button" class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav id="main-nav" class="modern-nav" aria-label="Main Navigation">
                     <a href="index.html">Home</a>
                     <a href="products.html">Products</a>
                     <a href="clients.html">Clients</a>
@@ -36,8 +49,9 @@
         </header>
 
         <!-- Hero Section -->
-        <section class="hero hero-small contact-hero" style="background: linear-gradient(135deg, rgba(1, 107, 185, 0.9) 0%, rgba(58, 148, 225, 0.85) 100%), url('images/inner-banner.jpg') center/cover no-repeat;">
+        <section class="hero hero-small contact-hero">
             <div class="hero-content">
+                <span class="hero-badge">Bhairahawa &amp; Kathmandu</span>
                 <h1 class="hero-title">Contact Us</h1>
                 <p class="hero-subtitle">We'd love to hear from you. Get in touch with our team.</p>
             </div>
@@ -47,49 +61,47 @@
         <main class="main-content">
             <!-- Sidebar -->
             <aside class="sidebar">
-                <!-- News & Events -->
                 <div class="sidebar-box">
-                    <h3>News & Events</h3>
-                    <div class="news-item">
-                        <span class="news-date">27 Sep 11</span>
-                        <a href="news-events.html" class="news-link">We are coming with new products</a>
-                    </div>
+                    <h3>News &amp; Events</h3>
                     <div class="news-item">
                         <span class="news-date">27 Oct 11</span>
-                        <a href="news-events.html" class="news-link">We are coming with new products</a>
+                        <a href="news-events.html" class="news-link">Expanding catalog with new telecom &amp; power solutions</a>
+                    </div>
+                    <div class="news-item">
+                        <span class="news-date">27 Sep 11</span>
+                        <a href="news-events.html" class="news-link">New certified equipment lines added for enterprise supply</a>
                     </div>
                     <a href="news-events.html" class="read-more">Read More</a>
                 </div>
 
-                <!-- Customer Voice -->
                 <div class="sidebar-box">
                     <h3>Customers Voice</h3>
-                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.6;">
-                        Om Sai Trade is a high-flying ISO 9001:2000 certified company. The certification itself talks about the quality benchmark being maintained by the firm.
+                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.65;">
+                        &ldquo;Om Sai Trade is a high-flying ISO 9001:2000 certified company. The certification itself talks about the quality benchmark being maintained by the firm.&rdquo;
                     </p>
                     <a href="customer-voice.html" class="read-more">Read More</a>
                 </div>
 
-                <!-- Certifications -->
                 <div class="sidebar-box">
                     <h3>Our Certifications</h3>
                     <div class="certification">
-                        <a href="images/ISO omsai-2.JPG" target="_blank">
+                        <a href="images/ISO omsai-2.JPG" title="Click to view full ISO 9001:2000 Certificate">
                             <img src="images/certification.gif" alt="ISO 9001:2000 Certification" loading="lazy">
                         </a>
+                        <p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; margin-bottom: 0;">Click badge to view certificate</p>
                     </div>
                 </div>
             </aside>
 
             <!-- Content Area -->
             <section class="content-area">
-                <h2 style="color: var(--primary-color); margin-bottom: var(--spacing-xl);">Get in Touch</h2>
+                <h2 style="color: var(--primary-deep); margin-bottom: var(--spacing-lg);">Get in Touch</h2>
 
                 <div class="contact-content">
                     <!-- Contact Information -->
                     <div class="contact-info">
                         <h3 style="margin-bottom: var(--spacing-lg);">Our Locations</h3>
-                        
+
                         <!-- Head Office -->
                         <div class="contact-item">
                             <div class="contact-item-icon">🏢</div>
@@ -97,8 +109,8 @@
                                 <h4>Head Office</h4>
                                 <p>S.N.P.-7, Narayansthan, Main Road, Siddarthanagar, Bhairahawa, Nepal.</p>
                                 <p style="margin-top: 8px;">
-                                    📞 Phone: +977-71-587633<br>
-                                    📱 Mob: +977-9857051000<br>
+                                    📞 Phone: <a href="tel:+97771587633">+977-71-587633</a><br>
+                                    📱 Mob: <a href="tel:+9779857051000">+977-9857051000</a><br>
                                     📠 FAX: +977-71-587427<br>
                                     📧 Email: <a href="mailto:info@omsai-trade.com">info@omsai-trade.com</a>
                                 </p>
@@ -110,55 +122,93 @@
                             <div class="contact-item-icon">🏬</div>
                             <div class="contact-item-text">
                                 <h4>Kathmandu Office</h4>
-                                <p>Tri-Netra Tole, Milan Chowk-44600 Kathmandu, Nepal.</p>
+                                <p>Tri-Netra Tole, Milan Chowk-44600, Kathmandu, Nepal.</p>
                                 <p style="margin-top: 8px;">
                                     📧 Email: <a href="mailto:omsai.trade@gmail.com">omsai.trade@gmail.com</a>
                                 </p>
                             </div>
                         </div>
 
+                        <!-- Business Hours -->
                         <div class="contact-item">
                             <div class="contact-item-icon">🕐</div>
                             <div class="contact-item-text">
                                 <h4>Business Hours</h4>
-                                <p>Monday - Sunday: 9:00 AM - 6:00 PM<br>
-                                Saturday: Closed</p>
+                                <p>
+                                    Sunday – Friday: 9:00 AM – 6:00 PM (NPT)<br>
+                                    Saturday: Closed
+                                </p>
                             </div>
                         </div>
                     </div>
 
                     <!-- Quick Contact Form -->
-                    <div>
-                        <h3 style="margin-bottom: var(--spacing-lg);">Send a Quick Message</h3>
-                        
-                        <form action="send.php" method="post">
-                            <div class="form-group">
-                                <label for="Name" class="form-label">Your Name <span class="required">*</span></label>
-                                <input type="text" id="Name" name="Name" class="form-control" placeholder="Enter your name" required>
+                    <div class="contact-form-panel">
+                        <h3 style="margin-bottom: var(--spacing-sm);">Send a Quick Message</h3>
+                        <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: var(--spacing-lg);">
+                            Have a question or need assistance? Send us a direct message and we will respond promptly.
+                        </p>
+
+                        <!-- Feedback Banners -->
+                        <div id="form-success" class="form-message form-message-success" role="status" style="display: none;">
+                            Thank you! Your message has been sent successfully.
+                        </div>
+                        <div id="form-error" class="form-message form-message-error" role="alert" style="display: none;">
+                            Unable to send your message. Please try again or email info@omsai-trade.com.
+                        </div>
+
+                        <form action="send.php" method="post" id="contact-form">
+                            <input type="hidden" name="source_page" value="contact-us.html">
+                            <div class="hp-field" aria-hidden="true">
+                                <label for="website">Website</label>
+                                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
                             </div>
 
-                            <div class="form-group">
-                                <label for="Email" class="form-label">Email <span class="required">*</span></label>
-                                <input type="email" id="Email" name="Email" class="form-control" placeholder="Enter your email" required>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="Name" class="form-label">Your Name <span class="required">*</span></label>
+                                    <input type="text" id="Name" name="Name" class="form-control" placeholder="Enter your full name" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="Email" class="form-label">Email <span class="required">*</span></label>
+                                    <input type="email" id="Email" name="Email" class="form-control" placeholder="you@company.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="Phone" class="form-label">Phone Number</label>
+                                    <input type="tel" id="Phone" name="Phone" class="form-control" placeholder="+977-...">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="Subject" class="form-label">Subject</label>
+                                    <select id="Subject" name="Subject" class="form-control">
+                                        <option value="General Contact">General Contact</option>
+                                        <option value="Product Enquiry">Product Enquiry</option>
+                                        <option value="Service Enquiry">Service Enquiry</option>
+                                        <option value="Tender Information">Tender Information</option>
+                                        <option value="Career / HR">Career / HR</option>
+                                    </select>
+                                </div>
                             </div>
 
                             <div class="form-group">
                                 <label for="Message" class="form-label">Message <span class="required">*</span></label>
-                                <textarea id="Message" name="Message" class="form-control" placeholder="Your message..." required style="min-height: 120px;"></textarea>
+                                <textarea id="Message" name="Message" class="form-control" placeholder="How can we help you?" required style="min-height: 120px;"></textarea>
                             </div>
 
-                            <button type="submit" class="btn btn-primary">Send Message</button>
+                            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Send Message</button>
                         </form>
                     </div>
                 </div>
 
                 <!-- Call to Action -->
-                <div style="text-align: center; margin-top: var(--spacing-xxl); padding: var(--spacing-xl); background: var(--bg-gray); border-radius: var(--radius-lg);">
-                    <h3 style="margin-bottom: var(--spacing-md);">Have a Detailed Requirement?</h3>
-                    <p style="color: var(--text-secondary); margin-bottom: var(--spacing-lg);">
-                        Use our detailed enquiry form for product-specific requests and quotes.
-                    </p>
-                    <a href="enquiry.html" class="btn btn-primary btn-lg">Go to Enquiry Form</a>
+                <div class="cta-banner">
+                    <h3>Have a Detailed Equipment Requirement?</h3>
+                    <p>Use our dedicated enquiry form for product-specific requests, tender BOQs, and formal quotations.</p>
+                    <a href="enquiry.html" class="btn btn-outline btn-lg">Go to Enquiry Form</a>
                 </div>
             </section>
         </main>
@@ -167,45 +217,45 @@
         <footer class="site-footer">
             <div class="footer-content">
                 <div class="footer-section">
+                    <h4>Om Sai Trade Concern</h4>
+                    <p>ISO 9001:2000 certified international trader and supplier of electrical, electronic, power backup, and telecom equipment across Nepal.</p>
+                </div>
+                <div class="footer-section">
                     <h4>Company</h4>
                     <ul>
                         <li><a href="about-us.html">About Us</a></li>
-                        <li><a href="about-us.html">Vision & Mission</a></li>
+                        <li><a href="clients.html">Our Clients</a></li>
+                        <li><a href="customer-voice.html">Customer Voice</a></li>
+                        <li><a href="news-events.html">News &amp; Events</a></li>
                         <li><a href="careers.html">Careers</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Services</h4>
+                    <h4>Products &amp; Services</h4>
                     <ul>
-                        <li><a href="services.html">Supply of Electrical Equipment</a></li>
+                        <li><a href="products.html">Product Catalog</a></li>
+                        <li><a href="services.html">Our Services</a></li>
                         <li><a href="services.html">Tender Based Supply</a></li>
-                        <li><a href="services.html">Telecom Equipment</a></li>
-                        <li><a href="services.html">Transmission Equipment</a></li>
+                        <li><a href="products.html">Power &amp; Backup Systems</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Products</h4>
-                    <ul>
-                        <li><a href="products.html">Telecommunication Equipment</a></li>
-                        <li><a href="products.html">Transmission Equipment</a></li>
-                        <li><a href="products.html">Telecom Testing Equipment</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Help & Support</h4>
+                    <h4>Contact &amp; Support</h4>
                     <ul>
                         <li><a href="contact-us.html">Contact Us</a></li>
-                        <li><a href="enquiry.html">Enquiry</a></li>
+                        <li><a href="enquiry.html">Request a Quote</a></li>
+                        <li><a href="mailto:info@omsai-trade.com">info@omsai-trade.com</a></li>
+                        <li><a href="tel:+97771587633">+977-71-587633</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>Copyright © 2026 Om Sai Trade Concern. All rights reserved.</p>
+                <p>Copyright &copy; 2026 Om Sai Trade Concern. All rights reserved.</p>
             </div>
         </footer>
     </div>
 
-    <!-- Chatbot -->
-    <script src="js/chatbot.js"></script>
+    <script src="js/site.js" defer></script>
+    <script src="js/chatbot.js" defer></script>
 </body>
 </html>

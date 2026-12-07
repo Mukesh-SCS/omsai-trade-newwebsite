@@ -5,7 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Om Sai Trade Concern Services - Supply of electrical, telecom, and transmission equipment. Government tender specialists.">
     <title>Our Services - Om Sai Trade Concern</title>
-    
+    <link rel="icon" href="images/LOGO.gif" type="image/gif">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
     <!-- Modern CSS System -->
     <link href="css/base.css" rel="stylesheet">
     <link href="css/layout.css" rel="stylesheet">
@@ -21,9 +25,18 @@
         <header class="modern-header">
             <div class="header-wrapper">
                 <div class="header-logo">
-                    <a href="index.html"><img src="images/LOGO.gif" alt="Om Sai Trade Concern Logo"></a>
+                    <a href="index.html">
+                        <span class="logo-badge"><img src="images/LOGO.gif" alt="Om Sai Trade Concern Logo"></span>
+                        <span class="brand-text">
+                            <span class="brand-name">Om Sai Trade Concern</span>
+                            <span class="brand-tagline">ISO 9001:2000 Certified</span>
+                        </span>
+                    </a>
                 </div>
-                <nav class="modern-nav" aria-label="Main Navigation">
+                <button type="button" class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+                <nav id="main-nav" class="modern-nav" aria-label="Main Navigation">
                     <a href="index.html">Home</a>
                     <a href="products.html">Products</a>
                     <a href="clients.html">Clients</a>
@@ -36,8 +49,9 @@
         </header>
 
         <!-- Hero Section -->
-        <section class="hero hero-small services-hero" style="background: linear-gradient(135deg, rgba(1, 107, 185, 0.9) 0%, rgba(58, 148, 225, 0.85) 100%), url('images/inner-banner.jpg') center/cover no-repeat;">
+        <section class="hero hero-small services-hero">
             <div class="hero-content">
+                <span class="hero-badge">End-to-End Supply &amp; Procurement</span>
                 <h1 class="hero-title">Our Services</h1>
                 <p class="hero-subtitle">Comprehensive solutions for electrical, telecom, and transmission equipment needs</p>
             </div>
@@ -47,157 +61,143 @@
         <main class="main-content">
             <!-- Sidebar -->
             <aside class="sidebar">
-                <!-- News & Events -->
                 <div class="sidebar-box">
-                    <h3>News & Events</h3>
-                    <div class="news-item">
-                        <span class="news-date">27 Sep 11</span>
-                        <a href="news-events.html" class="news-link">We are coming with new products</a>
-                    </div>
+                    <h3>News &amp; Events</h3>
                     <div class="news-item">
                         <span class="news-date">27 Oct 11</span>
-                        <a href="news-events.html" class="news-link">We are coming with new products</a>
+                        <a href="news-events.html" class="news-link">Expanding catalog with new telecom &amp; power solutions</a>
+                    </div>
+                    <div class="news-item">
+                        <span class="news-date">27 Sep 11</span>
+                        <a href="news-events.html" class="news-link">New certified equipment lines added for enterprise supply</a>
                     </div>
                     <a href="news-events.html" class="read-more">Read More</a>
                 </div>
 
-                <!-- Customer Voice -->
                 <div class="sidebar-box">
                     <h3>Customers Voice</h3>
-                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.6;">
-                        Om Sai Trade is a high-flying ISO 9001:2000 certified company. The certification itself talks about the quality benchmark being maintained by the firm.
+                    <p style="color: var(--text-secondary); font-size: 14px; line-height: 1.65;">
+                        &ldquo;Om Sai Trade is a high-flying ISO 9001:2000 certified company. The certification itself talks about the quality benchmark being maintained by the firm.&rdquo;
                     </p>
                     <a href="customer-voice.html" class="read-more">Read More</a>
                 </div>
 
-                <!-- Certifications -->
                 <div class="sidebar-box">
                     <h3>Our Certifications</h3>
                     <div class="certification">
-                        <a href="images/ISO omsai-2.JPG" target="_blank">
+                        <a href="images/ISO omsai-2.JPG" title="Click to view full ISO 9001:2000 Certificate">
                             <img src="images/certification.gif" alt="ISO 9001:2000 Certification" loading="lazy">
                         </a>
+                        <p style="font-size: 12px; color: var(--text-muted); margin-top: 8px; margin-bottom: 0;">Click badge to view certificate</p>
                     </div>
                 </div>
             </aside>
 
             <!-- Content Area -->
             <section class="content-area">
-                <h2 style="margin-bottom: var(--spacing-md); color: var(--primary-color);">What We Offer</h2>
+                <h2 style="margin-bottom: var(--spacing-sm); color: var(--primary-deep);">What We Offer</h2>
                 <p style="margin-bottom: var(--spacing-xl); color: var(--text-secondary);">
-                    Om Sai Trade Concern provides comprehensive services in the electrical, telecom, and transmission sectors. Our expertise spans from equipment supply to government tender participation.
+                    Om Sai Trade Concern delivers reliable sourcing, logistics, and supply services across the electrical, telecom, and transmission sectors—from single-site upgrades to large-scale government tenders.
                 </p>
 
                 <!-- Services Grid -->
                 <div class="services-grid">
                     <!-- Service 1: Electrical Equipment -->
-                    <article class="service-card card">
-                        <div class="service-card-image" style="background: linear-gradient(135deg, #e3edf6 0%, #d0e1f0 100%); display: flex; align-items: center; justify-content: center;">
-                            <span style="font-size: 64px;">⚡</span>
+                    <article class="service-card">
+                        <div class="service-card-image">
+                            <img src="images/products/electrical.jpg" alt="Industrial electrical switchgear and power distribution equipment" loading="lazy">
+                            <span class="service-card-badge">⚡ Electrical</span>
                         </div>
                         <div class="service-card-body">
-                            <div class="service-card-icon">
-                                <span>⚡</span>
-                            </div>
                             <h3 class="service-card-title">Supply of Electrical Equipment</h3>
                             <p class="service-card-text">
-                                Complete range of electrical equipment for industrial, commercial, and residential applications. Quality products from certified manufacturers.
+                                Complete range of electrical equipment for industrial, commercial, and utility applications—sourced from certified manufacturers.
                             </p>
-                            <a href="enquiry.html" class="btn btn-primary btn-sm">Get Quote</a>
+                            <a href="enquiry.html?subject=Service%20Enquiry&amp;item=Supply%20of%20Electrical%20Equipment" class="btn btn-primary btn-sm">Get Quote</a>
                         </div>
                     </article>
 
                     <!-- Service 2: Government Tender -->
-                    <article class="service-card card">
-                        <div class="service-card-image" style="background: linear-gradient(135deg, #e3edf6 0%, #d0e1f0 100%); display: flex; align-items: center; justify-content: center;">
-                            <span style="font-size: 64px;">🏛️</span>
+                    <article class="service-card">
+                        <div class="service-card-image">
+                            <img src="images/services/tender-supply.jpg" alt="Engineering procurement specialists inspecting infrastructure blueprints and logistics crates" loading="lazy">
+                            <span class="service-card-badge">🏛️ Public Sector</span>
                         </div>
                         <div class="service-card-body">
-                            <div class="service-card-icon">
-                                <span>🏛️</span>
-                            </div>
                             <h3 class="service-card-title">Tender Based Supply</h3>
                             <p class="service-card-text">
-                                Specialized in government tender participation and supply to government organizations. Proven track record of successful project deliveries.
+                                Specialized in government tender participation and bulk supply to public organizations with a proven track record of timely delivery.
                             </p>
-                            <a href="enquiry.html" class="btn btn-primary btn-sm">Get Quote</a>
+                            <a href="enquiry.html?subject=Tender%20Information&amp;item=Tender%20Based%20Supply" class="btn btn-primary btn-sm">Get Quote</a>
                         </div>
                     </article>
 
                     <!-- Service 3: Telecom Equipment -->
-                    <article class="service-card card">
-                        <div class="service-card-image" style="background: linear-gradient(135deg, #e3edf6 0%, #d0e1f0 100%); display: flex; align-items: center; justify-content: center;">
-                            <span style="font-size: 64px;">📡</span>
+                    <article class="service-card">
+                        <div class="service-card-image">
+                            <img src="images/products/telecom-equipment.jpg" alt="Telecommunication rack with fiber patch panels and RF connectors" loading="lazy">
+                            <span class="service-card-badge">📡 Telecom</span>
                         </div>
                         <div class="service-card-body">
-                            <div class="service-card-icon">
-                                <span>📡</span>
-                            </div>
                             <h3 class="service-card-title">Telecommunication Equipment</h3>
                             <p class="service-card-text">
-                                Full range of telecommunication equipment including cables, accessories, SIM cards, OTA systems, and RF components.
+                                Full range of telecommunication equipment including cables, conduits, SIM cards, OTA systems, and RF components.
                             </p>
-                            <a href="enquiry.html" class="btn btn-primary btn-sm">Get Quote</a>
+                            <a href="enquiry.html?subject=Service%20Enquiry&amp;item=Telecommunication%20Equipment" class="btn btn-primary btn-sm">Get Quote</a>
                         </div>
                     </article>
 
                     <!-- Service 4: Transmission Equipment -->
-                    <article class="service-card card">
-                        <div class="service-card-image" style="background: linear-gradient(135deg, #e3edf6 0%, #d0e1f0 100%); display: flex; align-items: center; justify-content: center;">
-                            <span style="font-size: 64px;">📶</span>
+                    <article class="service-card">
+                        <div class="service-card-image">
+                            <img src="images/products/transmission.jpg" alt="Microwave transmission dishes and RF repeater antennas on telecom tower" loading="lazy">
+                            <span class="service-card-badge">📶 Transmission</span>
                         </div>
                         <div class="service-card-body">
-                            <div class="service-card-icon">
-                                <span>📶</span>
-                            </div>
                             <h3 class="service-card-title">Transmission Equipment</h3>
                             <p class="service-card-text">
                                 SDH Radio, PDH Radio, RF Repeaters, RF Cables, Connectors, Antennas, Modems, Routers, and Ethernet switches.
                             </p>
-                            <a href="enquiry.html" class="btn btn-primary btn-sm">Get Quote</a>
+                            <a href="enquiry.html?subject=Service%20Enquiry&amp;item=Transmission%20Equipment" class="btn btn-primary btn-sm">Get Quote</a>
                         </div>
                     </article>
 
                     <!-- Service 5: Testing Equipment -->
-                    <article class="service-card card">
-                        <div class="service-card-image" style="background: linear-gradient(135deg, #e3edf6 0%, #d0e1f0 100%); display: flex; align-items: center; justify-content: center;">
-                            <span style="font-size: 64px;">🔬</span>
+                    <article class="service-card">
+                        <div class="service-card-image">
+                            <img src="images/products/testing-equipment.jpg" alt="Telecom engineers testing fiber and RF links with OTDR and spectrum analyzer" loading="lazy">
+                            <span class="service-card-badge">🔬 Diagnostics</span>
                         </div>
                         <div class="service-card-body">
-                            <div class="service-card-icon">
-                                <span>🔬</span>
-                            </div>
                             <h3 class="service-card-title">Telecom Testing Equipment</h3>
                             <p class="service-card-text">
-                                Professional testing equipment for telecom infrastructure. Ensure quality and compliance with industry standards.
+                                Professional diagnostic and RF/optical testing instruments for telecom infrastructure commissioning and quality compliance.
                             </p>
-                            <a href="enquiry.html" class="btn btn-primary btn-sm">Get Quote</a>
+                            <a href="enquiry.html?subject=Service%20Enquiry&amp;item=Telecom%20Testing%20Equipment" class="btn btn-primary btn-sm">Get Quote</a>
                         </div>
                     </article>
 
                     <!-- Service 6: Power Solutions -->
-                    <article class="service-card card">
-                        <div class="service-card-image" style="background: linear-gradient(135deg, #e3edf6 0%, #d0e1f0 100%); display: flex; align-items: center; justify-content: center;">
-                            <span style="font-size: 64px;">🔋</span>
+                    <article class="service-card">
+                        <div class="service-card-image">
+                            <img src="images/products/power-backup.jpg" alt="Enterprise UPS racks, VRLA battery bank, and solar inverter equipment" loading="lazy">
+                            <span class="service-card-badge">🔋 Power Backup</span>
                         </div>
                         <div class="service-card-body">
-                            <div class="service-card-icon">
-                                <span>🔋</span>
-                            </div>
-                            <h3 class="service-card-title">Power & Backup Solutions</h3>
+                            <h3 class="service-card-title">Power &amp; Backup Solutions</h3>
                             <p class="service-card-text">
-                                UPS systems, VRLA batteries, solar systems, SMPS rectifiers, and diesel generators for reliable power backup.
+                                UPS systems, VRLA batteries, solar systems, SMPS rectifiers, and diesel generators for uninterrupted site uptime.
                             </p>
-                            <a href="enquiry.html" class="btn btn-primary btn-sm">Get Quote</a>
+                            <a href="enquiry.html?subject=Service%20Enquiry&amp;item=Power%20%26%20Backup%20Solutions" class="btn btn-primary btn-sm">Get Quote</a>
                         </div>
                     </article>
                 </div>
 
                 <!-- Call to Action -->
-                <div style="text-align: center; margin-top: var(--spacing-xxl); padding: var(--spacing-xl); background: var(--bg-gray); border-radius: var(--radius-lg);">
-                    <h3 style="margin-bottom: var(--spacing-md);">Need a Custom Solution?</h3>
-                    <p style="margin-bottom: var(--spacing-lg); color: var(--text-secondary);">Contact us to discuss your specific requirements. Our team is ready to help.</p>
-                    <a href="enquiry.html" class="btn btn-primary btn-lg">Submit Enquiry</a>
+                <div class="cta-banner">
+                    <h3>Need a Custom Supply Solution?</h3>
+                    <p>Share your technical specifications or tender BOQ with our engineering and procurement team.</p>
+                    <a href="enquiry.html" class="btn btn-outline btn-lg">Submit Enquiry</a>
                 </div>
             </section>
         </main>
@@ -205,56 +205,46 @@
         <!-- Footer -->
         <footer class="site-footer">
             <div class="footer-content">
-                <!-- Company -->
+                <div class="footer-section">
+                    <h4>Om Sai Trade Concern</h4>
+                    <p>ISO 9001:2000 certified international trader and supplier of electrical, electronic, power backup, and telecom equipment across Nepal.</p>
+                </div>
                 <div class="footer-section">
                     <h4>Company</h4>
                     <ul>
                         <li><a href="about-us.html">About Us</a></li>
-                        <li><a href="about-us.html">Vision & Mission</a></li>
+                        <li><a href="clients.html">Our Clients</a></li>
+                        <li><a href="customer-voice.html">Customer Voice</a></li>
+                        <li><a href="news-events.html">News &amp; Events</a></li>
                         <li><a href="careers.html">Careers</a></li>
                     </ul>
                 </div>
-
-                <!-- Services -->
                 <div class="footer-section">
-                    <h4>Services</h4>
+                    <h4>Products &amp; Services</h4>
                     <ul>
-                        <li><a href="services.html">Supply of Electrical Equipment</a></li>
+                        <li><a href="products.html">Product Catalog</a></li>
+                        <li><a href="services.html">Our Services</a></li>
                         <li><a href="services.html">Tender Based Supply</a></li>
-                        <li><a href="services.html">Telecom Equipment</a></li>
-                        <li><a href="services.html">Transmission Equipment</a></li>
-                        <li><a href="services.html">Testing Equipment</a></li>
+                        <li><a href="products.html">Power &amp; Backup Systems</a></li>
                     </ul>
                 </div>
-
-                <!-- Products -->
                 <div class="footer-section">
-                    <h4>Products</h4>
-                    <ul>
-                        <li><a href="products.html">Telecommunication Equipment</a></li>
-                        <li><a href="products.html">Transmission Equipment</a></li>
-                        <li><a href="products.html">Telecom Testing Equipment</a></li>
-                        <li><a href="products.html">Telecom Products</a></li>
-                    </ul>
-                </div>
-
-                <!-- Help & Support -->
-                <div class="footer-section">
-                    <h4>Help & Support</h4>
+                    <h4>Contact &amp; Support</h4>
                     <ul>
                         <li><a href="contact-us.html">Contact Us</a></li>
-                        <li><a href="enquiry.html">Enquiry</a></li>
+                        <li><a href="enquiry.html">Request a Quote</a></li>
+                        <li><a href="mailto:info@omsai-trade.com">info@omsai-trade.com</a></li>
+                        <li><a href="tel:+97771587633">+977-71-587633</a></li>
                     </ul>
                 </div>
             </div>
-
             <div class="footer-bottom">
-                <p>Copyright © 2026 Om Sai Trade Concern. All rights reserved.</p>
+                <p>Copyright &copy; 2026 Om Sai Trade Concern. All rights reserved.</p>
             </div>
         </footer>
     </div>
 
-    <!-- Chatbot -->
-    <script src="js/chatbot.js"></script>
+    <script src="js/site.js" defer></script>
+    <script src="js/chatbot.js" defer></script>
 </body>
 </html>
